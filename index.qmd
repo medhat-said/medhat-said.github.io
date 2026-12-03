@@ -60,7 +60,7 @@ Developing practical sampling strategies and evaluating study size with clinical
 ::: {.theme-copy}
 ### Computational methods
 
-Exploring symbolic regression and Gaussian processes alongside pharmacometric modelling.
+Exploring Bayesian methods and machine learning alongside pharmacometric modelling.
 :::
 ::::
 

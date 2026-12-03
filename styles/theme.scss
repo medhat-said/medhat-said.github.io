@@ -102,3 +102,30 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 @media (max-width: 575px) {
   .phd-project .project-illustration { width: 105px; margin-right: 1.25rem; }
 }
+
+/* Align profile links beneath the portrait in two equal columns. */
+.profile-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .75rem; row-gap: .5rem; margin-top: 1.15rem; line-height: 1.65; }
+.profile-links p { margin: 0; }
+.profile-links a { display: inline-block; padding-block: .2rem; }
+
+.profile-links a { display: inline-flex; align-items: center; gap: .45rem; white-space: nowrap; }
+.profile-link-icon { display: inline-flex; align-items: center; justify-content: center; width: 1rem; flex: 0 0 1rem; font-size: .9rem; line-height: 1; }
+.orcid-mark { height: 1rem; border: 1px solid currentColor; border-radius: 50%; font-family: Arial, sans-serif; font-size: .65rem; font-weight: 600; }
+.profile-links { font-size: .875rem; column-gap: .5rem; }
+.profile-links a { gap: .35rem; }
+
+
+/* Experience journey: each entry extends the path to the next. */
+
+/* Local design proposal only. */
+#experience > section { position: relative; margin-left: 0; padding: 0 0 2.5rem 65px; }
+#experience > section > h3 { margin-top: 0; padding-top: .25rem; }
+#experience > section::before { content: ""; position: absolute; left: 0; top: 21px; bottom: -21px; width: 44px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 400' preserveAspectRatio='none'%3E%3Cpath d='M20 0 C58 90 -18 220 20 400' fill='none' stroke='%2373888d' stroke-width='1.8' stroke-dasharray='7 7' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }
+#experience > section:last-child::before { display: none; }
+#experience > section::after { content: ""; position: absolute; left: 10px; top: 10px; width: 20px; height: 20px; box-sizing: border-box; border: 2px solid #ddb37b; border-radius: 50%; background: var(--bs-body-bg, #faefdd); }
+#experience > h2 { margin-bottom: 2rem; }
+
+@media(max-width: 575px) { #experience > section { padding-left: 36px; } #experience > section::before { width: 22px; left: 0; } #experience > section::after { left: 2px; width: 18px; height: 18px; } }
+@media (max-width: 900px) { #experience .project-illustration-row:not(.phd-project) { grid-template-columns: 110px minmax(0,1fr); gap: 1rem; } #experience .project-illustration img { max-width: 100%; } }
+@media (max-width: 575px) { #experience .project-illustration-row:not(.phd-project) { grid-template-columns: 1fr; } #experience .project-illustration { max-width: 120px; } }
+

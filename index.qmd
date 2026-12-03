@@ -10,9 +10,13 @@ toc: false
 ![](images/medpic.jpeg){fig-alt="Medhat M. Said"}
 
 ::: {.profile-links}
-[Email](mailto:medhatalamoudi@hotmail.com) · [ORCID](https://orcid.org/0000-0001-7954-6580)
+[<i class="bi bi-envelope profile-link-icon" aria-hidden="true"></i> Email](mailto:medhatalamoudi@hotmail.com)
 
-[GitHub](https://github.com/medhat-said/) · [LinkedIn](https://www.linkedin.com/in/medhatsaid/)
+[<span class="profile-link-icon orcid-mark" aria-hidden="true">iD</span> ORCID](https://orcid.org/0000-0001-7954-6580)
+
+[<i class="bi bi-github profile-link-icon" aria-hidden="true"></i> GitHub](https://github.com/medhat-said/)
+
+[<i class="bi bi-linkedin profile-link-icon" aria-hidden="true"></i> LinkedIn](https://www.linkedin.com/in/medhatsaid/)
 :::
 :::
 
@@ -21,7 +25,7 @@ toc: false
 
 I am a pharmacometrician and postdoctoral researcher at the Princess Máxima Center for Pediatric Oncology in Utrecht.
 
-Within Máxima International, I work on pharmacokinetic and pharmacodynamic modelling and study design for paediatric oncology projects, collaborating with partner hospitals in Kenya, Malawi and Indonesia.
+Within Máxima International’s worldwide paediatric oncology collaborations, I work on pharmacokinetic and pharmacodynamic modelling and study design. My current projects include collaborations with partner hospitals in Kenya, Malawi and Indonesia.
 
 My doctoral research at Amsterdam UMC focused on the repurposing of imatinib for pulmonary diseases.
 

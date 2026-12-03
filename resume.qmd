@@ -12,16 +12,16 @@ May 2026 – present
 
 :::: {.project-illustration-row}
 ::: {.project-illustration}
-![](assets/international-pk-study.svg){fig-alt="Conceptual globe highlighting collaboration across Africa and Southeast Asia, alongside illustrative curves showing pharmacokinetic variability."}
+![](assets/international-pk-study.svg){fig-alt="A globe connected to children with varied skin tones and hairstyles, representing worldwide collaboration in paediatric oncology."}
 :::
 ::: {.project-description}
-I lead PK/PD research within Máxima International’s paediatric oncology projects, working with clinical investigators and partner hospitals in Kenya, Malawi and Indonesia on study protocols, sampling strategies, sample-size evaluations and pharmacometric analysis plans.
+I lead PK/PD research in paediatric oncology within Máxima International’s worldwide network of clinical investigators and partner hospitals. My current projects include collaborations in Kenya, Malawi and Indonesia, where I contribute to study protocols, sampling strategies, sample-size evaluations and pharmacometric analysis plans.
 :::
 ::::
 
-### PhD Candidate · Clinical Pharmacology & Pharmacy
+### PhD
 
-**Amsterdam UMC**  
+**Amsterdam UMC · Clinical Pharmacology & Pharmacy**  
 April 2022 – April 2026
 
 :::: {.project-illustration-row .phd-project}

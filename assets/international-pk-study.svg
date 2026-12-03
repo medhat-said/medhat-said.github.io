@@ -1,20 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
-<title>Global collaboration and pharmacokinetic variability</title>
-<desc>Conceptual globe centred on Africa and Asia, with partner-region markers and three differing concentration–time curves. The curves are illustrative and are not country-specific data.</desc>
-<rect x="1" y="1" width="318" height="238" rx="16" fill="#faefdd"/>
-<circle cx="117" cy="99" r="76" fill="#96adaa" fill-opacity=".12" stroke="#6e858b" stroke-width="1.6"/>
-<g stroke="#96adaa" stroke-width="1" opacity=".65"><ellipse cx="117" cy="99" rx="37" ry="76"/><path d="M41 99H193M52 60Q117 81 182 60M52 138Q117 117 182 138M117 23V175"/></g>
-<!-- Deliberately simplified continental silhouettes, not a geographic map. -->
-<path d="M83 64L98 59L111 64L116 78L133 88L127 102L118 108L112 128L100 142L93 127L92 109L80 96L73 81Z" fill="#96adaa" stroke="#6e858b" stroke-width="1"/>
-<path d="M89 45L102 39L116 45L123 39L139 43L150 38L169 49L178 62L171 75L157 73L149 88L140 85L132 69L120 65L113 57L99 58Z" fill="#d3b795" stroke="#6e858b" stroke-width="1"/>
-<path d="M150 91L157 95L163 108L158 114L152 106ZM165 119L177 122L185 127M153 124L162 127" stroke="#6e858b" stroke-width="3" stroke-linecap="round"/>
-<path d="M112 108Q141 76 174 124M112 108L107 123" stroke="#374f5b" stroke-width="1.5" stroke-dasharray="5 5"/>
-<g fill="#faefdd" stroke="#e6923b" stroke-width="1.5"><circle cx="112" cy="108" r="4.5"/><circle cx="107" cy="123" r="4.5"/><circle cx="174" cy="124" r="4.5"/></g>
-<!-- Inset isolates illustrative PK variation from geographic markers. -->
-<rect x="154" y="144" width="150" height="82" rx="8" fill="#faefdd"/>
-<path d="M166 151V213H294" stroke="#96adaa" stroke-width="1.3"/>
-<path d="M171 207C178 200 179 158 192 157S209 188 230 195S267 204 290 207" stroke="#374f5b" stroke-width="2"/>
-<path d="M171 207C181 203 186 174 198 174S219 196 240 203S276 208 290 209" stroke="#6e858b" stroke-width="2" stroke-dasharray="5 3"/>
-<path d="M171 207C179 203 181 168 195 165S217 179 239 186S270 196 290 198" stroke="#c39d70" stroke-width="2"/>
-<g fill="#faefdd" stroke="#e6923b" stroke-width="1.2"><circle cx="192" cy="157" r="3"/><circle cx="230" cy="195" r="3"/></g>
+<title>Worldwide collaboration for children with cancer</title>
+<desc>A globe without country markers connects to four children with varied skin tones and hairstyles. The illustration represents inclusive international paediatric oncology research.</desc>
+<!-- A geographic-neutral globe keeps the emphasis on worldwide collaboration. -->
+<g stroke="#73888d" stroke-width="1.5">
+<circle cx="160" cy="79" r="58" fill="#96adaa" fill-opacity=".12"/>
+<ellipse cx="160" cy="79" rx="25" ry="58"/>
+<path d="M102 79H218M111 48Q160 65 209 48M111 110Q160 93 209 110M160 21V137"/>
+</g>
+<g stroke="#73888d" stroke-width="1.5" stroke-dasharray="5 5">
+<path d="M111 110Q64 111 40 158M141 134Q118 143 119 163M179 134Q201 145 201 163M209 110Q258 111 280 158"/>
+</g>
+<g fill="#faefdd" stroke="#ddb37b" stroke-width="1.8"><circle cx="111" cy="110" r="4"/><circle cx="141" cy="134" r="4"/><circle cx="179" cy="134" r="4"/><circle cx="209" cy="110" r="4"/></g>
+<!-- Equal visual weight; appearance is not linked to pharmacokinetic differences. -->
+<g stroke="#374e59" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 221V207Q18 191 40 191Q62 191 63 207V221" fill="#96adaa"/>
+<circle cx="40" cy="176" r="17" fill="#b68159"/>
+<path d="M23 175Q19 157 29 158Q32 149 40 155Q49 149 53 158Q63 159 57 175L52 167Q40 171 28 166Z" fill="#374e59"/>
+<path d="M96 221V208Q96 191 119 191Q142 191 142 208V221" fill="#d1b89c"/>
+<circle cx="119" cy="176" r="17" fill="#edc8a4"/>
+<path d="M102 172Q100 154 119 155Q138 154 136 174L127 164L104 169Z" fill="#73888d"/>
+<path d="M178 221V208Q178 191 201 191Q224 191 224 208V221" fill="#96adaa"/>
+<path d="M182 178Q179 155 201 154Q222 155 220 189L212 194H188Z" fill="#374e59"/>
+<circle cx="201" cy="177" r="16" fill="#d5a477"/>
+<path d="M185 174L188 161Q202 153 215 164L217 175Q204 172 198 163Q195 172 185 174Z" fill="#374e59"/>
+<path d="M257 221V207Q258 191 280 191Q302 191 303 207V221" fill="#d1b89c"/>
+<circle cx="280" cy="176" r="17" fill="#825b46"/>
+<path d="M263 172Q261 154 280 155Q299 155 297 173Q284 167 263 172Z" fill="#374e59"/>
+</g>
+<g stroke="#374e59" stroke-width="1.5" stroke-linecap="round">
+<path d="M34 177h.1M46 177h.1M113 177h.1M125 177h.1M195 178h.1M207 178h.1M274 177h.1M286 177h.1"/>
+<path d="M36 184Q40 187 44 184M115 184Q119 187 123 184M197 185Q201 188 205 185M276 184Q280 187 284 184"/>
+</g>
 </svg>

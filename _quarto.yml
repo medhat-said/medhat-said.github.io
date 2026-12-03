@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - interactive/
 
 website:
   title: "Medhat M. Said"
@@ -13,6 +15,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: medicine-explained.qmd
+        text: What I do
       - href: resume.qmd
         text: CV
 

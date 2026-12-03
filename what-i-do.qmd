@@ -1,0 +1,87 @@
+---
+title: "What I do"
+toc: false
+css: [styles/explainer.css, styles/simple.css]
+---
+
+```{=html}
+<nav class="reading-switch" aria-label="Choose an explanation"><a href="medicine-explained.html" >A simple introduction</a><a href="what-i-do.html" aria-current="page">Explore the science</a></nav>
+```
+
+::: {.explainer}
+::: {.lead-copy}
+I study how medicines behave in the body, why their effects differ between people, and how we can use mathematics and patient data to improve treatment.
+
+This page lets you explore some of the questions I work on. Follow the first five examples for a short introduction, or jump straight to a question.
+
+**Every example uses a fictional medicine and synthetic data. These demonstrations are for learning, not for choosing treatment.** Nothing you enter is sent to a server.
+:::
+
+```{=html}
+<nav aria-label="Explore this page"><a href="#pharmacokinetics">What happens when you take a tablet?</a><a href="#patient-variability">Why does the same dose produce different exposure?</a><a href="#drug-response">Is more medicine always better?</a><a href="#learning-from-data">How can a few blood samples teach us about a person?</a><a href="#precision-dosing">Can measurements help us choose a dose?</a><a href="#clinical-trials">What can we learn before a study starts?</a><a href="#gaussian-processes">What if we do not know the shape of the curve?</a></nav>
+```
+
+```{=html}
+<section class="demo" id="pharmacokinetics"><p class="eyebrow">01 · Medicines and the body</p><h2>What happens when you take a tablet?</h2><p>Medicine enters the bloodstream, then the body removes it. Move the controls to see how the amount taken and the speed of removal change the concentration over time.</p><div class="lab" data-demo="pharmacokinetics"><div><div class="plot"></div><p class="legend"></p></div><div class="controls"></div></div><p class="readout" aria-live="polite"></p><p>Try doubling the dose, then doubling clearance. Exposure means the total concentration accumulated over time—not the amount of medicine remaining in the body.</p><details><summary>How the model works</summary><p>One compartment, complete absorption, fixed volume 30 L and first-order absorption and elimination. C(t) = D ka / [V(ka − CL/V)] × [exp(−CL t/V) − exp(−ka t)]. AUC = D/CL per dose. The reported elimination half-life is ln(2)V/CL; slow absorption can determine the terminal slope instead. Repeated doses are summed every 12 hours from time zero, not assumed at steady state.</p></details></section>
+```
+
+```{=html}
+<section class="demo" id="patient-variability"><p class="eyebrow">02 · Different people</p><h2>Why does the same dose produce different exposure?</h2><p>People can remove the same medicine at different speeds. These virtual people all receive 100 mg; only their clearance differs.</p><div class="lab" data-demo="patient-variability"><div><div class="plot"></div><p class="legend"></p></div><div class="controls"></div></div><p class="readout" aria-live="polite"></p><p>Increasing the number of people reveals more of the population. It does not make the people themselves more alike.</p><details><summary>How the model works</summary><p>CLᵢ = 3 exp(ηᵢ), ηᵢ ~ Normal(0, ω²), with ω² = ln(1 + CV²). The typical clearance is the median, not the arithmetic mean. Seeded normal draws remain fixed while controls move. The shaded area is the empirical central 90% of individual profiles, not uncertainty in the population mean. No age or ethnicity covariates are used.</p></details></section>
+```
+
+```{=html}
+<section class="demo" id="drug-response"><p class="eyebrow">03 · Benefit and harm</p><h2>Is more medicine always better?</h2><p>Exposure can increase the chance of benefit, but also the chance of an unwanted effect. The two need not rise at the same rate.</p><div class="lab" data-demo="drug-response"><div><div class="plot"></div><p class="legend"></p></div><div class="controls"></div></div><p class="readout" aria-live="polite"></p><p>These fictional probabilities describe separate events. Benefit and harm can occur in the same person; they do not have to add up to 100%.</p><details><summary>How the model works</summary><p>Both curves use P(E) = Eʰ/(EC50ʰ + Eʰ). Benefit: EC50 = 20, h = 2. Harm: EC50 = 70, h = 3. Exposure is in arbitrary units. These are invented relationships, not estimates for imatinib or chemotherapy. They omit delayed and cumulative effects.</p></details></section>
+```
+
+```{=html}
+<section class="demo" id="learning-from-data"><p class="eyebrow">04 · Learning from measurements</p><h2>How can a few blood samples teach us about a person?</h2><p>We start with a range of plausible predictions based on previous knowledge. Blood measurements help us update those predictions for one fictional person.</p><div class="lab" data-demo="learning-from-data"><div><div class="plot"></div><p class="legend"></p></div><div class="controls"></div></div><p class="readout" aria-live="polite"></p><p>Try early and later samples. Samples taken while a medicine is being removed can tell us more about clearance in this particular model.</p><details><summary>How the model works</summary><p>Numerical Bayesian updating on a uniform log-clearance grid from 0.3 to 15 L/h, with a Normal(log 3, 0.45²) prior on log-clearance. Likelihood: independent Gaussian error on log concentration. Volume and absorption are known. Bands are pointwise 95% credible intervals for the latent concentration, excluding future measurement error. Synthetic log-errors are fixed across controls and scaled by the selected noise. The prior is truncated to the grid.</p></details></section>
+```
+
+```{=html}
+<section class="demo" id="precision-dosing"><p class="eyebrow">05 · Individual decisions</p><h2>Can measurements help us choose a dose?</h2><p>Three fictional people remove medicine at different speeds. Use their noisy blood samples to estimate exposure, then compare your choice with a model-based choice.</p><div class="lab" data-demo="precision-dosing"><div><div class="plot"></div><p class="legend"></p></div><div class="controls"></div></div><p class="readout" aria-live="polite"></p><p>A model can help compare options, but it cannot remove uncertainty or replace clinical judgement. The target here is invented.</p><details><summary>How the model works</summary><p>Uses the same clearance posterior as the previous example with up to five samples at 1, 2, 4, 8 and 12 hours and log-error SD 0.15. Candidate doses 25–250 in increments of 5 maximize posterior P(25 ≤ dose/CL ≤ 45). These are fictional dose units and a fictional exposure target. Bands represent uncertainty in the underlying concentration. Patient selection is synthetic and has no clinical or demographic meaning.</p></details></section>
+```
+
+```{=html}
+<section class="demo" id="clinical-trials"><p class="eyebrow">Optional · Planning research</p><h2>What can we learn before a study starts?</h2><p>A virtual population lets us compare treatment strategies under the same assumptions. A separate design calculation asks how well a study could estimate clearance.</p><div class="lab" data-demo="clinical-trials"><div><div class="plot"></div><p class="legend"></p></div><div class="controls"></div></div><p class="readout" aria-live="polite"></p><p>Exposure categories are not clinical outcomes. Simulations help plan real studies; they do not replace them.</p><details><summary>How the model works</summary><p>The same seeded clearances and synthetic sample errors are used for both strategies. Individualized doses use noisy measurements and the same Bayesian target objective as module 5. The precision example is a local Fisher-information approximation for one shared log-clearance, with known volume and absorption, independent log-error SD 0.2 and no between-person variability. It is not a population-PK power calculation.</p></details></section>
+```
+
+```{=html}
+<section class="demo" id="gaussian-processes"><p class="eyebrow">Optional · Learning a relationship</p><h2>What if we do not know the shape of the curve?</h2><p>A flexible model can learn a smooth relationship from observations. Compare it with a fixed biological shape, or combine the two.</p><div class="lab" data-demo="gaussian-processes"><div><div class="plot"></div><p class="legend"></p></div><div class="controls"></div></div><p class="readout" aria-live="polite"></p><p>Try a short smoothness scale and then look beyond the observations. Flexibility is useful, but predictions depend on assumptions—especially where data are missing.</p><details><summary>How the model works</summary><p>Gaussian process with squared-exponential kernel k(x,x′) = 0.25 exp[−(x−x′)²/(2ℓ²)], Gaussian observation noise, Cholesky conditioning and 10⁻⁹ diagonal jitter. Shading is pointwise 95% latent posterior uncertainty. The predefined Emax shape is fixed, not fitted; the hybrid uses it as the GP prior mean. Data come from a different smooth curve with fixed synthetic errors. Outputs are response units, not probabilities; unconstrained GP predictions may leave 0–1. Hyperparameters are chosen by the visitor, not estimated.</p></details></section>
+```
+
+## In my research
+
+::: {.research-links}
+![](assets/global-paediatric-collaboration.svg){fig-alt="Worldwide paediatric oncology collaboration"}
+
+### Improving treatment for children
+
+Within Máxima International’s worldwide collaborations, my current research includes projects with partner hospitals in low- and middle-income countries (LMICs). I use pharmacometric models to investigate questions such as:
+
+- **Does malnutrition change how children process chemotherapy?** I investigate whether nutritional status and body composition help explain differences in drug clearance and exposure beyond body size, and how exposure relates to toxicity and treatment interruptions.
+- **Why does vincristine behave differently across patients and treatment settings?** I study its pharmacokinetics, including how it distributes and binds in the body, to understand variation in exposure and what this could mean for dosing.
+- **How can we better understand vincristine-related nerve problems?** Vincristine-induced peripheral neuropathy (VIPN) can cause weakness, altered sensation and difficulties with everyday activities. I explore how symptoms and examination findings can be used to measure its severity, alongside questions about the relationship between drug exposure and toxicity.
+
+These are ongoing research questions, aimed at informing future approaches to safer, more effective treatment. Explore [patient variability](#patient-variability), [benefit and harm](#drug-response), [individual decisions](#precision-dosing) and [study design](#clinical-trials).
+:::
+
+### Finding new uses for an existing medicine
+My doctoral research investigated imatinib repurposing for pulmonary diseases, including how exposure relates to benefit and adverse effects. Explore [benefit and harm](#drug-response), or read the [publications on my CV](resume.qmd#selected-publications).
+
+### Developing mathematical methods
+I explore Bayesian methods and machine learning alongside pharmacometric modelling. Try [learning from measurements](#learning-from-data) and [Gaussian processes](#gaussian-processes).
+
+## Further reading
+
+[ICH M15: General Principles for Model-Informed Drug Development](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/m15-general-principles-model-informed-drug-development) provides the broader framework for planning, evaluating and communicating modelling evidence. The FDA issued its final guidance in June 2026.
+
+For a more specialised reference, see the [FDA’s population pharmacokinetics guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/population-pharmacokinetics). For the mathematics behind the last example, see [Gaussian Processes for Machine Learning](https://gaussianprocess.org/gpml/).
+
+Published background to the research questions above includes the [CHAPATI vincristine exposure feasibility study](https://pubmed.ncbi.nlm.nih.gov/38956809/) and a [vincristine exposure–neuropathy modelling and simulation study](https://doi.org/10.1007/s40262-023-01336-1). These provide context; they are distinct from my ongoing projects and the fictional demonstrations on this page.
+
+[Explore the calculation source](interactive/models.mjs).
+
+```{=html}
+<script type="module" src="interactive/explainer.mjs"></script>
+```
+:::

@@ -68,7 +68,7 @@ Exploring Bayesian methods and machine learning alongside pharmacometric modelli
 :::
 ::::
 
-[Experience and publications](resume.qmd)
+[Explore what I do](medicine-explained.qmd) · [Experience and publications](resume.qmd)
 :::::
 :::
 

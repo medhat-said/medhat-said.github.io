@@ -1,0 +1,10 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import * as m from '../interactive/models.mjs';
+const close=(a,b,t=1e-5)=>assert.ok(Math.abs(a-b)<t,`${a} != ${b}`);
+test('PK AUC numerical integral and equal-rate limit',()=>{let dt=.005,sum=0;for(let t=0;t<300;t+=dt)sum+=m.pk(t)*dt;close(sum,100/3,.001);close(m.pk(4,100,3,.1),100/30*.1*4*Math.exp(-.4));assert.throws(()=>m.pk(1,100,0));});
+test('repeated doses use superposition and approach periodic steady state',()=>{close(m.repeated(13,100,3,1.5),m.pk(13)+m.pk(1));close(m.repeated(241,100,3,1.5),m.repeated(253,100,3,1.5),1e-8);});
+test('reproducible lognormal distribution and CV',()=>{assert.deepEqual(m.population(25,35),m.population(25,35));let a=m.population(100000,35),mean=a.reduce((s,x)=>s+x)/a.length,sd=Math.sqrt(a.reduce((s,x)=>s+(x-mean)**2,0)/a.length);close(sd/mean,.35,.006);});
+test('response half maximum and monotonicity',()=>{close(m.hill(20,20,2),.5);close(m.hill(0),0);assert.ok(m.hill(100)>m.hill(50));});
+test('posterior normalized; informative samples recover clearance',()=>{let p=m.posterior([2,8,16].map(x=>({x,y:m.pk(x,100,4.5)})),.05);close(p.reduce((s,x)=>s+x.w,0),1);close(m.weighted(p.map(x=>({x:x.cl,w:x.w})),.5),4.5,.1);let d=m.optimize(p);for(let c=25;c<=250;c+=5)assert.ok(m.attain(p,d)>=m.attain(p,c)-1e-12);});
+test('GP matches one-observation analytic solution',()=>{let x=.4,y=.7,noise=.1,p=m.gp([{x,y}],[x],.2,noise)[0];close(p.y,.25/(.25+noise**2+1e-9)*y);close((p.hi-p.y)/1.96,Math.sqrt(.25-.25**2/(.25+noise**2+1e-9)));});
+test('all supported extremes finite and design information scales with n',()=>{for(let cl of [1,8])for(let ka of [.1,3])for(let d of [25,250])for(let t of m.grid(0,48))assert.ok(Number.isFinite(m.repeated(t,d,cl,ka))&&m.pk(t,d,cl,ka)>=0);close(m.precision(80)/m.precision(20),.5);for(let n of [3,9])for(let l of [.05,.6])for(let noise of [.02,.2])assert.ok(m.gp(m.grid(.12,.88,n-1).map(x=>({x,y:m.hill(x)})),m.grid(0,1.3),l,noise).every(p=>Number.isFinite(p.hi)&&p.hi>=p.lo));});
+test('trial paired reproducibility',()=>{assert.deepEqual(m.trial(20,100,35,true),m.trial(20,100,35,true));});

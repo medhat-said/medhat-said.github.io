@@ -1,0 +1,53 @@
+---
+title: "What does a medicine do?"
+toc: false
+css: styles/simple.css
+---
+
+```{=html}
+<nav class="reading-switch" aria-label="Choose an explanation"><a href="medicine-explained.html" aria-current="page">A simple introduction</a><a href="what-i-do.html" >Explore the science</a></nav>
+```
+
+::: {.simple-story}
+::: {.simple-intro}
+Two people can take the same medicine, but it may work differently for each of them. My job is to help understand why—and how doctors can use medicines better.
+
+**Four little examples. About three minutes.**
+
+These examples use an imaginary medicine. They do not tell you how to take your own medicines.
+:::
+
+```{=html}
+<section class="story-step" id="journey"><p class="story-number">01 · A medicine’s journey</p><h2>Where does medicine go?</h2><p class="story-copy">A tablet breaks down after you swallow it. Medicine passes through the wall of the intestine into your blood and can travel around your body. Over time, your body removes it.</p><div class="story-demo"><div class="story-picture" id="picture-journey"></div><div class="story-control"><p><strong>Move through the day</strong></p><label for="control-journey">Hours after taking the tablet</label><output for="control-journey" id="value-journey"></output><input id="control-journey" type="range" min="0" max="24" step="1" value="2"><button type="button" data-reset="journey">Start again</button><p class="story-answer" id="answer-journey" aria-live="polite"></p></div></div></section>
+```
+
+```{=html}
+<section class="story-step" id="people"><p class="story-number">02 · Different people</p><h2>Why can the same dose act differently?</h2><p class="story-copy">Two people can take the same amount of medicine. But one person’s body may remove it faster, so less stays in their blood.</p><div class="story-demo"><div class="story-picture" id="picture-people"></div><div class="story-control"><p><strong>Compare two fictional people</strong></p><label for="control-people">Hours after the same dose</label><output for="control-people" id="value-people"></output><input id="control-people" type="range" min="0" max="24" step="1" value="8"><button type="button" data-reset="people">Start again</button><p class="story-answer" id="answer-people" aria-live="polite"></p></div></div></section>
+```
+
+```{=html}
+<section class="story-step" id="balance"><p class="story-number">03 · Finding a balance</p><h2>Is more always better?</h2><p class="story-copy">A medicine may help, but it can also cause unwanted effects. The aim is to find an amount that helps while keeping those effects acceptable.</p><div class="story-demo"><div class="story-picture" id="picture-balance"></div><div class="story-control"><p><strong>Try less or more</strong></p><label for="control-balance">Amount of our fictional medicine</label><output for="control-balance" id="value-balance"></output><input id="control-balance" type="range" min="1" max="5" step="1" value="2"><button type="button" data-reset="balance">Start again</button><p class="story-answer" id="answer-balance" aria-live="polite"></p></div></div></section>
+```
+
+```{=html}
+<section class="story-step" id="clues"><p class="story-number">04 · My part in the story</p><h2>How can a few blood samples help?</h2><p class="story-copy">A blood sample gives us a clue about how much medicine is in someone’s blood. I use these clues with computer models to help understand what happens between measurements.</p><div class="story-demo"><div class="story-picture" id="picture-clues"></div><div class="story-control"><p><strong>Reveal the clues</strong></p><label for="control-clues">Blood samples revealed</label><output for="control-clues" id="value-clues"></output><input id="control-clues" type="range" min="0" max="5" step="1" value="0"><button type="button" data-reset="clues">Start again</button><p class="story-answer" id="answer-clues" aria-live="polite"></p></div></div></section>
+```
+
+## Why this matters to me
+
+::: {.research-ending}
+![](assets/global-paediatric-collaboration.svg){fig-alt="A globe connected to children of varied backgrounds"}
+
+I work with teams caring for children with cancer, including in countries where healthcare resources can be limited.
+
+We want to understand whether children who are undernourished process medicines differently, and why some children develop nerve problems during treatment. We study these questions to help improve future treatment.
+
+My work involves planning studies, looking carefully at measurements and building computer models. These models help us ask better questions. Doctors bring that evidence together with their knowledge of each child.
+:::
+
+[Want to see the graphs and explore further?](what-i-do.qmd)
+
+```{=html}
+<script type="module" src="interactive/simple.mjs"></script>
+```
+:::

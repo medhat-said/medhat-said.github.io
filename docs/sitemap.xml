@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://medhat-said.github.io/what-i-do.html</loc>
+    <lastmod>2026-12-03T20:37:24.079Z</lastmod>
+  </url>
+  <url>
     <loc>https://medhat-said.github.io/index.html</loc>
-    <lastmod>2026-12-03T15:48:32.147Z</lastmod>
+    <lastmod>2026-12-03T20:37:24.080Z</lastmod>
   </url>
   <url>
     <loc>https://medhat-said.github.io/resume.html</loc>
     <lastmod>2026-12-03T15:52:22.024Z</lastmod>
+  </url>
+  <url>
+    <loc>https://medhat-said.github.io/medicine-explained.html</loc>
+    <lastmod>2026-12-03T20:40:06.494Z</lastmod>
   </url>
 </urlset>

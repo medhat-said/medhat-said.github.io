@@ -1,10 +1,31 @@
 [
   {
+    "objectID": "what-i-do.html",
+    "href": "what-i-do.html",
+    "title": "What I do",
+    "section": "",
+    "text": "A simple introductionExplore the science"
+  },
+  {
+    "objectID": "what-i-do.html#in-my-research",
+    "href": "what-i-do.html#in-my-research",
+    "title": "What I do",
+    "section": "In my research",
+    "text": "In my research\n\n\n\nImproving treatment for children\nWithin Máxima International’s worldwide collaborations, my current research includes projects with partner hospitals in low- and middle-income countries (LMICs). I use pharmacometric models to investigate questions such as:\n\nDoes malnutrition change how children process chemotherapy? I investigate whether nutritional status and body composition help explain differences in drug clearance and exposure beyond body size, and how exposure relates to toxicity and treatment interruptions.\nWhy does vincristine behave differently across patients and treatment settings? I study its pharmacokinetics, including how it distributes and binds in the body, to understand variation in exposure and what this could mean for dosing.\nHow can we better understand vincristine-related nerve problems? Vincristine-induced peripheral neuropathy (VIPN) can cause weakness, altered sensation and difficulties with everyday activities. I explore how symptoms and examination findings can be used to measure its severity, alongside questions about the relationship between drug exposure and toxicity.\n\nThese are ongoing research questions, aimed at informing future approaches to safer, more effective treatment. Explore patient variability, benefit and harm, individual decisions and study design.\n\n\n\nFinding new uses for an existing medicine\nMy doctoral research investigated imatinib repurposing for pulmonary diseases, including how exposure relates to benefit and adverse effects. Explore benefit and harm, or read the publications on my CV.\n\n\nDeveloping mathematical methods\nI explore Bayesian methods and machine learning alongside pharmacometric modelling. Try learning from measurements and Gaussian processes."
+  },
+  {
+    "objectID": "what-i-do.html#further-reading",
+    "href": "what-i-do.html#further-reading",
+    "title": "What I do",
+    "section": "Further reading",
+    "text": "Further reading\nICH M15: General Principles for Model-Informed Drug Development provides the broader framework for planning, evaluating and communicating modelling evidence. The FDA issued its final guidance in June 2026.\nFor a more specialised reference, see the FDA’s population pharmacokinetics guidance. For the mathematics behind the last example, see Gaussian Processes for Machine Learning.\nPublished background to the research questions above includes the CHAPATI vincristine exposure feasibility study and a vincristine exposure–neuropathy modelling and simulation study. These provide context; they are distinct from my ongoing projects and the fictional demonstrations on this page.\nExplore the calculation source."
+  },
+  {
     "objectID": "index.html#research-themes",
     "href": "index.html#research-themes",
     "title": "Medhat M. Said",
     "section": "Research themes",
-    "text": "Research themes\n\n\n\n\n\nClinical pharmacometrics\nUnderstanding drug exposure and response to guide dosing in paediatric oncology and other clinical settings.\n\n\n\n\n\n\n\nStudy design\nDeveloping practical sampling strategies and evaluating study size with clinical collaborators.\n\n\n\n\n\n\n\nComputational methods\nExploring Bayesian methods and machine learning alongside pharmacometric modelling.\n\n\nExperience and publications"
+    "text": "Research themes\n\n\n\n\n\nClinical pharmacometrics\nUnderstanding drug exposure and response to guide dosing in paediatric oncology and other clinical settings.\n\n\n\n\n\n\n\nStudy design\nDeveloping practical sampling strategies and evaluating study size with clinical collaborators.\n\n\n\n\n\n\n\nComputational methods\nExploring Bayesian methods and machine learning alongside pharmacometric modelling.\n\n\nExplore what I do · Experience and publications"
   },
   {
     "objectID": "resume.html",
@@ -26,5 +47,19 @@
     "title": "Curriculum vitae",
     "section": "Selected publications",
     "text": "Selected publications\n\nSaid, M.M., et al. (2026). Adaptive imatinib regimens can mitigate cumulative toxicity while sustaining hemodynamic benefit: A model-based simulation of the positioning imatinib for pulmonary arterial hypertension trial. British Journal of Clinical Pharmacology.\nDe Carlo, A., et al. (2026). Model-informed precision dosing of carboplatin in cancer patients by leveraging myelosuppression data from electronic health records. British Journal of Clinical Pharmacology.\nSaid, M.M., et al. (2025). Disease–drug–drug interaction of imatinib in COVID-19 ARDS: A pooled population pharmacokinetic analysis. CPT: Pharmacometrics & Systems Pharmacology.\nFu, Y., et al. (2022). A novel cardiovascular systems model to quantify drugs’ effects on the inter-relationship between contractility and other hemodynamic variables. CPT: Pharmacometrics & Systems Pharmacology."
+  },
+  {
+    "objectID": "medicine-explained.html",
+    "href": "medicine-explained.html",
+    "title": "What does a medicine do?",
+    "section": "",
+    "text": "A simple introductionExplore the science"
+  },
+  {
+    "objectID": "medicine-explained.html#why-this-matters-to-me",
+    "href": "medicine-explained.html#why-this-matters-to-me",
+    "title": "What does a medicine do?",
+    "section": "Why this matters to me",
+    "text": "Why this matters to me\n\n\nI work with teams caring for children with cancer, including in countries where healthcare resources can be limited.\nWe want to understand whether children who are undernourished process medicines differently, and why some children develop nerve problems during treatment. We study these questions to help improve future treatment.\nMy work involves planning studies, looking carefully at measurements and building computer models. These models help us ask better questions. Doctors bring that evidence together with their knowledge of each child.\n\nWant to see the graphs and explore further?"
   }
 ]

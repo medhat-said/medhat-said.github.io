@@ -1,10 +1,10 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Medhat Said",
-    "section": "",
-    "text": "I’m a postdoctoral researcher and pharmacometrician at the Princess Máxima Center for Pediatric Oncology in Utrecht, within Máxima International. I help build and lead an international research programme with partner hospitals across Kenya, Indonesia, Malawi, Egypt, Suriname, and Eurasia, where we develop and implement studies aimed at improving cancer treatment for children worldwide.\nAt the heart of my work is a simple question: how can we make sure every child receives the right dose of the right drug, regardless of where they live?\nTo answer that, I develop mathematical models that describe how anticancer drugs behave in the body and use them to understand why children respond differently to treatment. Most dosing guidelines are based on studies in high-income countries, yet children differ in their genetics, nutritional status, physiology, and the healthcare systems in which they receive treatment. By combining clinical pharmacology, pharmacometrics, pharmacogenomics, and implementation research, I work to understand that variability and translate it into treatment strategies that are practical, evidence-based, and tailored to the child in front of us."
+    "objectID": "index.html#research-themes",
+    "href": "index.html#research-themes",
+    "title": "Medhat M. Said",
+    "section": "Research themes",
+    "text": "Research themes\n\n\n\n\n\nClinical pharmacometrics\nUnderstanding drug exposure and response to guide dosing in paediatric oncology and other clinical settings.\n\n\n\n\n\n\n\nStudy design\nDeveloping practical sampling strategies and evaluating study size with clinical collaborators.\n\n\n\n\n\n\n\nComputational methods\nExploring symbolic regression and Gaussian processes alongside pharmacometric modelling.\n\n\nExperience and publications"
   },
   {
     "objectID": "resume.html",
@@ -21,45 +21,10 @@
     "text": "Princess Máxima Center for Pediatric Oncology · Máxima International\nMay 2026 – present\n\n\n\n\n\nI lead PK/PD research within Máxima International’s paediatric oncology projects, working with clinical investigators and partner hospitals in Kenya, Malawi and Indonesia on study protocols, sampling strategies, sample-size evaluations and pharmacometric analysis plans.\n\n\n\n\n\nAmsterdam UMC\nApril 2022 – April 2026\n\n\n\n\n\nMy doctoral research explored imatinib repurposing for pulmonary diseases. I developed joint population PK models of total and unbound imatinib in COVID-19–associated ARDS and pulmonary arterial hypertension, including nonlinear protein binding. I also used repeated time-to-event and biomarker turnover models to evaluate exposure–response relationships and dosing strategies balancing efficacy and toxicity.\n\n\n\n\n\nCertara\nSeptember 2021 – March 2022\n\n\n\n\n\nDeveloped a minimal PBPK model of antibodies incorporating FcRn recycling and antigen-sweeping properties, integrating animal and human PK data.\n\n\n\n\n\nLeiden Academic Centre for Drug Research\nOctober 2019 – July 2020\n\n\n\n\n\nDeveloped a cardiovascular systems model using pressure–volume loop theory and characterised atenolol concentration–effect relationships across haemodynamic endpoints."
   },
   {
-    "objectID": "resume.html#teaching-and-supervision",
-    "href": "resume.html#teaching-and-supervision",
-    "title": "Curriculum vitae",
-    "section": "Teaching and supervision",
-    "text": "Teaching and supervision\nI supervise PhD students and visiting scientists in the Huitema group, supporting population PK modelling and methodological research using symbolic regression and Gaussian processes. This includes NONMEM training and guidance on model development, interpretation and scientific writing.\nAt Amsterdam UMC, I supervised MSc research projects and taught pharmacokinetics in BSc and MSc courses, using R Shiny applications for interactive practical sessions."
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Curriculum vitae",
-    "section": "Education",
-    "text": "Education\n\nPhD in clinical pharmacometrics and repurposing of imatinib for pulmonary diseases · 2022–2026\nAmsterdam UMC\nMSc in Bio-Pharmaceutical Sciences, Systems Biomedicine and Pharmacology · 2019–2022\nLeiden University\nBSc (Honours) in Bio-Pharmaceutical Sciences · 2016–2019\nLeiden University"
-  },
-  {
-    "objectID": "resume.html#methods-and-software",
-    "href": "resume.html#methods-and-software",
-    "title": "Curriculum vitae",
-    "section": "Methods and software",
-    "text": "Methods and software\nPopulation PK/PD modelling, exposure–response analysis, time-to-event and turnover models, dosing simulations, PK sampling strategies and sample-size evaluation.\nSoftware: NONMEM, PsN, R, R Shiny, Julia and MonolixSuite."
-  },
-  {
     "objectID": "resume.html#selected-publications",
     "href": "resume.html#selected-publications",
     "title": "Curriculum vitae",
     "section": "Selected publications",
     "text": "Selected publications\n\nSaid, M.M., et al. (2026). Adaptive imatinib regimens can mitigate cumulative toxicity while sustaining hemodynamic benefit: A model-based simulation of the positioning imatinib for pulmonary arterial hypertension trial. British Journal of Clinical Pharmacology.\nDe Carlo, A., et al. (2026). Model-informed precision dosing of carboplatin in cancer patients by leveraging myelosuppression data from electronic health records. British Journal of Clinical Pharmacology.\nSaid, M.M., et al. (2025). Disease–drug–drug interaction of imatinib in COVID-19 ARDS: A pooled population pharmacokinetic analysis. CPT: Pharmacometrics & Systems Pharmacology.\nFu, Y., et al. (2022). A novel cardiovascular systems model to quantify drugs’ effects on the inter-relationship between contractility and other hemodynamic variables. CPT: Pharmacometrics & Systems Pharmacology."
-  },
-  {
-    "objectID": "resume.html#selected-training",
-    "href": "resume.html#selected-training",
-    "title": "Curriculum vitae",
-    "section": "Selected training",
-    "text": "Selected training\nUppsala Pharmacometric Summer School (2025); Scientific Modeling Augmented by ML using DeepPumas, PumasAI (2025); Modelling and Simulation with MonolixSuite (2024); University Teaching Qualification (2023)."
-  },
-  {
-    "objectID": "index.html#research-themes",
-    "href": "index.html#research-themes",
-    "title": "Medhat M. Said",
-    "section": "Research themes",
-    "text": "Research themes\n\n\n\n\n\nClinical pharmacometrics\nUnderstanding drug exposure and response to guide dosing in paediatric oncology and other clinical settings.\n\n\n\n\n\n\n\nStudy design\nDeveloping practical sampling strategies and evaluating study size with clinical collaborators.\n\n\n\n\n\n\n\nComputational methods\nExploring symbolic regression and Gaussian processes alongside pharmacometric modelling.\n\n\nExperience, teaching and education"
   }
 ]

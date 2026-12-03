@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none"><rect x="1" y="1" width="318" height="238" rx="16" fill="#faefdd"/><title>Ventricular pressure–volume modelling</title><desc>Conceptual ventricular pressure–volume loop with distinct filling, contraction, ejection and relaxation phases. A second loop suggests a changed haemodynamic state.</desc>
+<path d="M47 27V198H268" stroke="#96adaa" stroke-width="1.5"/>
+<path d="M92 174V80C92 51 142 44 179 56C194 61 208 69 208 90V185C165 185 128 181 92 174Z" fill="#96adaa" fill-opacity=".22" stroke="#374f5b" stroke-width="2.5"/>
+<path d="M107 174V99C107 75 143 66 169 73C183 76 189 84 189 100V181C158 181 128 179 107 174Z" stroke="#6e858b" stroke-width="1.8" stroke-dasharray="7 5"/>
+<g fill="#faefdd" stroke="#e6923b" stroke-width="1.5"><circle cx="92" cy="174" r="6"/><circle cx="92" cy="80" r="6"/><circle cx="208" cy="90" r="6"/><circle cx="208" cy="185" r="6"/></g>
+<g fill="#6e858b" font-family="Georgia,serif" font-size="14"><text x="19" y="37">P</text><text x="269" y="219">V</text></g></svg>

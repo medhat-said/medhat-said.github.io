@@ -4,21 +4,27 @@ project:
 
 website:
   title: "Medhat M. Said"
+  description: "Personal website of Medhat M. Said — postdoctoral researcher and pharmacometrician at the Princess Máxima Center for Pediatric Oncology in Utrecht."
+  site-url: https://medhat-said.github.io
+  open-graph: true
+  twitter-card: true
+  favicon: images/medpic.jpeg
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: resume.qmd
+        text: CV
 
 format:
   html:
-    theme: 
-      light: cosmo
-      dark: solar
+    theme:
+      light: [cosmo, styles/theme.scss]
+      dark: [darkly, styles/theme.scss, styles/dark.scss]
     css: styles.css
     toc: true
     page-layout: full
+    smooth-scroll: true
+    include-after-body: includes/landscape-footer.html
 
 editor: visual
-
-

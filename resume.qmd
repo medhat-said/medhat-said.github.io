@@ -1,0 +1,69 @@
+---
+title: "Curriculum vitae"
+toc: true
+---
+
+## Experience
+
+### Postdoctoral Researcher
+
+**Princess Máxima Center for Pediatric Oncology · Máxima International**  
+May 2026 – present
+
+:::: {.project-illustration-row}
+::: {.project-illustration}
+![](assets/international-pk-study.svg){fig-alt="Conceptual globe highlighting collaboration across Africa and Southeast Asia, alongside illustrative curves showing pharmacokinetic variability."}
+:::
+::: {.project-description}
+I lead PK/PD research within Máxima International’s paediatric oncology projects, working with clinical investigators and partner hospitals in Kenya, Malawi and Indonesia on study protocols, sampling strategies, sample-size evaluations and pharmacometric analysis plans.
+:::
+::::
+
+### PhD Candidate · Clinical Pharmacology & Pharmacy
+
+**Amsterdam UMC**  
+April 2022 – April 2026
+
+:::: {.project-illustration-row .phd-project}
+::: {.project-illustration}
+![](assets/thesis-cover.png){fig-alt="Front cover of Same Drug, Different Story by Medhat M. Said"}
+:::
+::: {.project-description}
+My doctoral research explored imatinib repurposing for pulmonary diseases. I developed joint population PK models of total and unbound imatinib in COVID-19–associated ARDS and pulmonary arterial hypertension, including nonlinear protein binding. I also used repeated time-to-event and biomarker turnover models to evaluate exposure–response relationships and dosing strategies balancing efficacy and toxicity.
+:::
+::::
+
+### Research Intern · QSP
+
+**Certara**  
+September 2021 – March 2022
+
+:::: {.project-illustration-row}
+::: {.project-illustration}
+![](assets/antibody-recycling.svg){fig-alt="Conceptual endosomal antibody recycling, receptor binding and antigen release."}
+:::
+::: {.project-description}
+Developed a minimal PBPK model of antibodies incorporating FcRn recycling and antigen-sweeping properties, integrating animal and human PK data.
+:::
+::::
+
+### Research Intern · Quantitative Pharmacology
+
+**Leiden Academic Centre for Drug Research**  
+October 2019 – July 2020
+
+:::: {.project-illustration-row}
+::: {.project-illustration}
+![](assets/cardiovascular-model.svg){fig-alt="Conceptual ventricular pressure–volume loops representing two haemodynamic states."}
+:::
+::: {.project-description}
+Developed a cardiovascular systems model using pressure–volume loop theory and characterised atenolol concentration–effect relationships across haemodynamic endpoints.
+:::
+::::
+
+## Selected publications
+
+- Said, M.M., et al. (2026). [Adaptive imatinib regimens can mitigate cumulative toxicity while sustaining hemodynamic benefit: A model-based simulation of the positioning imatinib for pulmonary arterial hypertension trial](https://doi.org/10.1002/bcp.70806). *British Journal of Clinical Pharmacology*.
+- De Carlo, A., et al. (2026). [Model-informed precision dosing of carboplatin in cancer patients by leveraging myelosuppression data from electronic health records](https://doi.org/10.1002/bcp.70413). *British Journal of Clinical Pharmacology*.
+- Said, M.M., et al. (2025). [Disease–drug–drug interaction of imatinib in COVID-19 ARDS: A pooled population pharmacokinetic analysis](https://doi.org/10.1002/psp4.13299). *CPT: Pharmacometrics & Systems Pharmacology*.
+- Fu, Y., et al. (2022). [A novel cardiovascular systems model to quantify drugs’ effects on the inter-relationship between contractility and other hemodynamic variables](https://doi.org/10.1002/psp4.12774). *CPT: Pharmacometrics & Systems Pharmacology*.

@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+$body-bg: #263941;
+$body-color: #e8e2d8;
+$navbar-bg: #263941;
+$navbar-fg: #e8e2d8;
+$navbar-hl: #a7c4c0;
+$link-color: #a7c4c0;
+$link-hover-color: #d1b89c;
+$primary: #96adaa;
+$secondary: #d1b89c;
+/*-- scss:rules --*/
+:root { --editorial-rule: rgba(232,226,216,.22); }
+.landscape { opacity: .65; }
+body { background-color: #263941; color: #e8e2d8; }
+.navbar { background-color: #263941; }
+.navbar .navbar-brand, .navbar .nav-link, .navbar .navbar-title { color: #e8e2d8; }
+.navbar .nav-link.active, a { color: #a7c4c0; }
+a:hover { color: #d1b89c; }
+h1, h2, h3, h4, .title { color: #e8e2d8; }
+.navbar { --bs-navbar-color: #e8e2d8; --bs-navbar-toggler-border-color: #96adaa; }
+.navbar .quarto-color-scheme-toggle, .navbar #quarto-search { color: #e8e2d8; }
+.navbar .quarto-color-scheme-toggle .bi, .navbar .navbar-toggler-icon { filter: brightness(0) invert(1); }
+.navbar #quarto-search svg { color: #e8e2d8; stroke: #e8e2d8; }

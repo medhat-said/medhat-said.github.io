@@ -1,0 +1,96 @@
+/*-- scss:defaults --*/
+$body-bg: #faefdd;
+$body-color: #374f5b;
+$primary: #374f5b;
+$secondary: #73888d;
+$link-color: #456b70;
+$link-hover-color: #374f5b;
+$navbar-bg: #faefdd;
+$navbar-fg: #374f5b;
+$navbar-hl: #456b70;
+$font-family-sans-serif: "Montserrat", sans-serif;
+$headings-font-family: "Merriweather", Georgia, serif;
+$font-size-base: 1.05rem;
+$headings-font-weight: 500;
+$line-height-base: 1.75;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Montserrat:wght@400;500;600&display=swap');
+:root { --editorial-rule: rgba(55,78,89,.18); }
+.navbar { border-bottom: 1px solid var(--editorial-rule); box-shadow: none; padding: 1rem 2rem; }
+.navbar-title { font-family: "Merriweather", Georgia, serif; font-size: 1.15rem; }
+h1,h2,h3 { letter-spacing: -.02em; }
+a { text-underline-offset: 4px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+::selection { background: #d1b89c; color: #263941; }
+.homepage { max-width: 1050px; margin: 0 auto; padding: 5rem 2rem 3rem; }
+.profile-layout { display: grid; grid-template-columns: 205px minmax(0,1fr); gap: 4rem; align-items: start; }
+.profile-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+.profile-photo p { margin-bottom: 0; }
+.profile-links { font-size: .9rem; margin-top: 1rem; line-height: 2; }
+.profile-links a { white-space: nowrap; }
+.profile-intro h1 { font-size: clamp(2rem,4vw,2.65rem); margin: 0 0 1.5rem; }
+.profile-intro > p { max-width: 64ch; margin-bottom: 1.2rem; }
+.dissertation { border-top: 1px solid var(--editorial-rule); margin-top: 2.5rem; padding-top: 1.65rem; }
+.dissertation :is(h2, h4) { font-size: 1.45rem; border: 0; padding: 0; margin: 0 0 .6rem; }
+.dissertation p { margin-bottom: .5rem; }
+.dissertation-meta { font-size: .9rem; }
+.landscape { width: 100%; line-height: 0; overflow: hidden; }
+.landscape p { margin: 0; }
+.landscape img { width: 100%; margin: 0; display: block; }
+.nav-footer { background: #374f5b; color: #faefdd; }
+@media (max-width: 768px) {
+  .homepage { padding: 2.5rem 1.5rem; }
+  .profile-layout { grid-template-columns: 1fr; gap: 2rem; }
+  .profile-photo { max-width: 180px; }
+  .navbar { padding: .8rem 1rem; }
+  .landscape img { width: 180%; max-width: none; margin-left: -40%; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } }
+
+/* Dissertation cover: quiet typography, irregular terrain and connected points. */
+.profile-intro h1 { font-weight: 400; font-size: clamp(1.9rem,3.3vw,2.4rem); line-height: 1.35; }
+.profile-intro > p { font-size: .96rem; line-height: 1.9; }
+.dissertation { display: grid; grid-template-columns: 105px minmax(0,1fr); gap: 1.5rem; align-items: center; position: relative; }
+.dissertation::before { content: ""; position: absolute; width: 9px; height: 9px; border: 1px solid #d68c3c; border-radius: 50%; background: var(--bs-body-bg); top: -5px; left: 0; }
+.dissertation { border-top-style: dashed; }
+.dissertation-cover p { margin: 0; }
+.dissertation-cover img { width: 105px; height: auto; display: block; }
+.dissertation :is(h2, h4) { font-size: 1.15rem; line-height: 1.6; }
+.dissertation-copy > p { font-size: .87rem; line-height: 1.75; }
+.dissertation-meta { font-size: .8rem; margin-top: .75rem; }
+.landscape img { aspect-ratio: 1440 / 350; }
+@media (max-width: 480px) { .dissertation { grid-template-columns: 80px minmax(0,1fr); gap: 1rem; } .dissertation-cover img { width: 80px; } .dissertation :is(h2, h4) { font-size: 1rem; } }
+
+.project-illustration-row { display: grid; grid-template-columns: 180px minmax(0,1fr); align-items: center; gap: 1.75rem; margin: 1.2rem 0 2rem; }
+.project-illustration p, .project-description p { margin-bottom: 0; }
+.project-illustration img { width: 180px; height: auto; display: block; border-radius: 12px; }
+@media (max-width: 575px) { .project-illustration-row { grid-template-columns: 1fr; gap: 1rem; } }
+
+.research-themes { margin: 3.5rem 0 0 269px; }
+.research-themes > h2 { font-size: 1.45rem; border: 0; margin-bottom: 1.5rem; }
+.research-theme { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 1.5rem; align-items: center; padding: 1.25rem 0; border-top: 1px dashed var(--editorial-rule); }
+.theme-illustration img { width: 120px; height: auto; border-radius: 8px; }
+.theme-illustration p, .theme-copy p { margin: 0; }
+.theme-copy h3 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.theme-copy p { font-size: .9rem; line-height: 1.8; }
+.research-themes > p { margin-top: 1.5rem; }
+@media (max-width: 768px) { .research-themes { margin-left: 0; } }
+@media (max-width: 480px) { .research-theme { grid-template-columns: 85px minmax(0,1fr); gap: 1rem; } .theme-illustration img { width: 85px; } }
+
+/* Shared landscape ending for every Quarto page. */
+.site-landscape { grid-column: 1 / -1 !important; width: 100%; max-width: none; min-width: 0; justify-self: stretch; flex-shrink: 0; margin: 0; padding-top: 2rem; }
+.site-landscape svg { display: block; width: 100%; height: auto; }
+@media (max-width: 768px) { .site-landscape svg { width: 180%; max-width: none; margin-left: -40%; } }
+
+.phd-project .project-description p + p { margin-top: 1.25rem; }
+.phd-project .project-illustration img { width: 140px; max-width: 100%; margin-inline: auto; border-radius: 0; }
+
+/* Let the PhD description flow around the cover, then use the full width. */
+.phd-project { display: flow-root; }
+.phd-project .project-illustration { float: left; width: 140px; margin: .25rem 1.75rem 1rem 0; }
+.phd-project .project-description { display: block; }
+.phd-project .project-illustration img { width: 100%; margin: 0; }
+@media (max-width: 575px) {
+  .phd-project .project-illustration { width: 105px; margin-right: 1.25rem; }
+}

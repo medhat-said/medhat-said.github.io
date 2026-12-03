@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
+<title>Global collaboration and pharmacokinetic variability</title>
+<desc>Conceptual globe centred on Africa and Asia, with partner-region markers and three differing concentration–time curves. The curves are illustrative and are not country-specific data.</desc>
+<rect x="1" y="1" width="318" height="238" rx="16" fill="#faefdd"/>
+<circle cx="117" cy="99" r="76" fill="#96adaa" fill-opacity=".12" stroke="#6e858b" stroke-width="1.6"/>
+<g stroke="#96adaa" stroke-width="1" opacity=".65"><ellipse cx="117" cy="99" rx="37" ry="76"/><path d="M41 99H193M52 60Q117 81 182 60M52 138Q117 117 182 138M117 23V175"/></g>
+<!-- Deliberately simplified continental silhouettes, not a geographic map. -->
+<path d="M83 64L98 59L111 64L116 78L133 88L127 102L118 108L112 128L100 142L93 127L92 109L80 96L73 81Z" fill="#96adaa" stroke="#6e858b" stroke-width="1"/>
+<path d="M89 45L102 39L116 45L123 39L139 43L150 38L169 49L178 62L171 75L157 73L149 88L140 85L132 69L120 65L113 57L99 58Z" fill="#d3b795" stroke="#6e858b" stroke-width="1"/>
+<path d="M150 91L157 95L163 108L158 114L152 106ZM165 119L177 122L185 127M153 124L162 127" stroke="#6e858b" stroke-width="3" stroke-linecap="round"/>
+<path d="M112 108Q141 76 174 124M112 108L107 123" stroke="#374f5b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<g fill="#faefdd" stroke="#e6923b" stroke-width="1.5"><circle cx="112" cy="108" r="4.5"/><circle cx="107" cy="123" r="4.5"/><circle cx="174" cy="124" r="4.5"/></g>
+<!-- Inset isolates illustrative PK variation from geographic markers. -->
+<rect x="154" y="144" width="150" height="82" rx="8" fill="#faefdd"/>
+<path d="M166 151V213H294" stroke="#96adaa" stroke-width="1.3"/>
+<path d="M171 207C178 200 179 158 192 157S209 188 230 195S267 204 290 207" stroke="#374f5b" stroke-width="2"/>
+<path d="M171 207C181 203 186 174 198 174S219 196 240 203S276 208 290 209" stroke="#6e858b" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M171 207C179 203 181 168 195 165S217 179 239 186S270 196 290 198" stroke="#c39d70" stroke-width="2"/>
+<g fill="#faefdd" stroke="#e6923b" stroke-width="1.2"><circle cx="192" cy="157" r="3"/><circle cx="230" cy="195" r="3"/></g>
+</svg>

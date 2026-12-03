@@ -67,16 +67,24 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .project-illustration img { width: 180px; height: auto; display: block; border-radius: 12px; }
 @media (max-width: 575px) { .project-illustration-row { grid-template-columns: 1fr; gap: 1rem; } }
 
-.research-themes { margin: 3.5rem 0 0 269px; }
-.research-themes > h2 { font-size: 1.45rem; border: 0; margin-bottom: 1.5rem; }
-.research-theme { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 1.5rem; align-items: center; padding: 1.25rem 0; border-top: 1px dashed var(--editorial-rule); }
-.theme-illustration img { width: 120px; height: auto; border-radius: 8px; }
+/* Full-width research themes beneath the profile. */
+.research-themes { margin: 3.5rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 1.75rem; row-gap: .75rem; }
+.research-themes > h2 { grid-column: 1 / -1; font-size: 1.45rem; border: 0; margin: 0; }
+.research-theme { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; padding-top: .5rem; border-top: 1px dashed var(--editorial-rule); min-width: 0; }
+.theme-illustration img { width: 170px; max-width: 100%; height: auto; border-radius: 8px; }
 .theme-illustration p, .theme-copy p { margin: 0; }
-.theme-copy h3 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.theme-copy h3 { font-size: 1.05rem; margin: 0 0 .65rem; line-height: 1.5; }
 .theme-copy p { font-size: .9rem; line-height: 1.8; }
-.research-themes > p { margin-top: 1.5rem; }
-@media (max-width: 768px) { .research-themes { margin-left: 0; } }
-@media (max-width: 480px) { .research-theme { grid-template-columns: 85px minmax(0,1fr); gap: 1rem; } .theme-illustration img { width: 85px; } }
+.research-themes > p { grid-column: 1 / -1; margin: .25rem 0 0; }
+@media (max-width: 768px) {
+  .research-themes { grid-template-columns: 1fr; gap: 1.5rem; }
+  .research-theme { display: grid; grid-template-columns: 120px minmax(0,1fr); align-items: center; gap: 1.25rem; }
+  .theme-illustration img { width: 120px; }
+}
+@media (max-width: 480px) {
+  .research-theme { grid-template-columns: 85px minmax(0,1fr); gap: 1rem; }
+  .theme-illustration img { width: 85px; }
+}
 
 /* Shared landscape ending for every Quarto page. */
 .site-landscape { grid-column: 1 / -1 !important; width: 100%; max-width: none; min-width: 0; justify-self: stretch; flex-shrink: 0; margin: 0; padding-top: 2rem; }

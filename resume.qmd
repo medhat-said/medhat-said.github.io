@@ -12,7 +12,7 @@ May 2026 – present
 
 :::: {.project-illustration-row}
 ::: {.project-illustration}
-![](assets/international-pk-study.svg){fig-alt="A globe connected to children with varied skin tones and hairstyles, representing worldwide collaboration in paediatric oncology."}
+![](assets/global-paediatric-collaboration.svg){fig-alt="A globe connected to children with varied skin tones and hairstyles, representing worldwide collaboration in paediatric oncology."}
 :::
 ::: {.project-description}
 I lead PK/PD research in paediatric oncology within Máxima International’s worldwide network of clinical investigators and partner hospitals. My current projects include collaborations in Kenya, Malawi and Indonesia, where I contribute to study protocols, sampling strategies, sample-size evaluations and pharmacometric analysis plans.
